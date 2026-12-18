@@ -1,0 +1,108 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境（不入库，各机器自建）
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.junit.xml
+.pytest_cache/
+
+# Flask 本地数据库
+instance/
+*.db
+*.sqlite
+
+# 环境变量密钥
+.env
+.env.local
+
+# IDE配置
+.idea/
+.vscode/
+.trae/
+*.iml
+
+# 日志文件
+*.log
+logs/
+
+# 前端依赖与构建产物
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+
+# 移动端：安装包与 Android 构建产物不入库
+mobile-app/android/
+mobile-app/.gradle/
+mobile-app/build/
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+
+# 用户上传附件（隐私内容，禁止入库）
+uploads/
+
+# 风险台账（隐患清单仅本地留存，不入公开仓库）
+存在隐患.md
+
+# Trae/Agent 临时文件
+*.tmp
+_tmp_*
+.screenshots/
+
+# 文档文件
+
+# 部署文档（含环境规划与操作口径，仅本机保留，不入版本库）
+阿里云部署指南.md
+阿里云部署操作手册.md
+Docker笔记本上线部署指南.md
+AI多供应商切换实施预案.md
+用户关系与角色关联管理建议.md
+
+
+# 随项目走的可移植工具链（MinGW-w64 编译器，体积大禁止入库；换电脑整目录拷走即用）
+# v7.0 起整目录排除：原只排除 mingw64/ 与 *.zip 两条子路径，tools/ 下其它内容仍会被跟踪
+tools/
