@@ -1,0 +1,110 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+# 但打包配方必须入库：v8.6 升级批前 app.spec 一直是「本地手改、仓库没有」，
+# 别人 clone 下来根本不知道 frozen 包怎么打（hiddenimports 与字体资源都在里面）
+!app.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.junit.xml
+.pytest_cache/
+
+# Flask 本地数据库
+instance/
+*.db
+*.sqlite
+
+# 环境变量密钥
+# 原先只写了 .env / .env.local 两条精确名，frontend/.env.development 这类带后缀的环境文件会漏网，
+# 故补 .env.* 通配；示例文件（若将来提供）显式放行。
+.env
+.env.local
+.env.*
+!.env.example
+!*.env.example
+
+# IDE配置
+.idea/
+.vscode/
+.trae/
+*.iml
+
+# 日志文件
+*.log
+logs/
+
+# 前端依赖与构建产物
+node_modules/
+frontend/dist/
+
+# 用户上传附件（隐私内容，禁止入库）
+uploads/
+
+# 风险台账（隐患清单仅本地留存，不入公开仓库）——归位后由下方「文档仓库」规则覆盖
+存在隐患.md
+
+# Trae/Agent 临时文件
+*.tmp
+_tmp_*
+.screenshots/
+# Trae 会话附件（用户拖入的截图/文件副本，属本地临时物料）
+.attachments/
+
+# npm 误装产生的空占位件（如 `npm i exam-system-frontend@1.0.0` 留下的 0 字节文件）
+exam-system-frontend@*
+
+# 根目录一次性临时件（_ 开头的探针/盘点脚本、_msg.txt 提交信息、_login_* 请求体、_srv_* 服务重定向日志等）：
+# 只本机用、含凭证或噪声，一律不入库不上传（含账号口令的清单只走聊天汇报，不落仓库文件）
+/_*
+
+# 文档文件
+# 文档仓库（v8.11 起文档统一归位到本目录）：**只入库四份常驻文档**——说明文档 / 更新日志 / 后续方向 / 环境兼容说明，
+# 其余方案稿·评估稿·部署指南（阿里云、Docker、OJ、Agent、模块化、千人机构等）一律仅本机保留。
+# 写法要点：必须先 `文档仓库/*` 忽略**目录内容**再用 `!` 白名单放行——写 `文档仓库/` 会把整个目录
+# 忽略掉，Git 根本不会进去找那几份文件，`!` 白名单也就失效了。
+文档仓库/*
+!文档仓库/说明文档.md
+!文档仓库/更新日志.md
+!文档仓库/后续方向.md
+!文档仓库/环境兼容说明.md
+
+
+
+# 随项目走的可移植工具链（MinGW-w64 编译器，体积大禁止入库；换电脑整目录拷走即用）
+# v7.0 起整目录排除：原只排除 mingw64/ 与 *.zip 两条子路径，tools/ 下其它内容仍会被跟踪
+tools/
